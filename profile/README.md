@@ -9,9 +9,7 @@
      Use absolute raw URLs if the images don't render, e.g.
      https://raw.githubusercontent.com/axlode/.github/main/profile/assets/logo-dark.svg -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/assets/logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/assets/logo-light.svg">
-  <img alt="Axlode" src="./profile/assets/logo-light.svg" width="280">
+  <img alt="Axlode" src="./profile/assets/logo.svg" width="280">
 </picture>
 
 # ⬡ AXLODE
