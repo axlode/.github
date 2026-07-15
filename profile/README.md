@@ -8,9 +8,7 @@
      profile/assets/logo-light.svg → shown in GitHub light mode
      Use absolute raw URLs if the images don't render, e.g.
      https://raw.githubusercontent.com/axlode/.github/main/profile/assets/logo-dark.svg -->
-<picture>
-  <img alt="Axlode" src="./profile/assets/logo.svg" width="280">
-</picture>
+<img alt="Axlode" src="https://raw.githubusercontent.com/axlode/.github/main/profile/assets/logo.svg" width="280">
 
 # ⬡ AXLODE
 
